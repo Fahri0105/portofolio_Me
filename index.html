@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio</title>
+    <link rel="icon" href="https://fav.farm/💻" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom CSS for the typing effect and other styles */
+        body {
+            background-color: #020617; /* bg-slate-950 */
+            color: #e2e8f0; /* text-slate-200 */
+        }
+
+        .font-mono {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .accent-color {
+            color: #22d3ee; /* cyan-400 */
+        }
+
+        .btn-accent {
+            background-color: #22d3ee;
+            color: #020617;
+            transition: all 0.3s ease;
+        }
+
+        .btn-accent:hover {
+            background-color: #67e8f9;
+            box-shadow: 0 0 15px #22d3ee;
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.3); /* slate-900 with opacity */
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(51, 65, 85, 0.5); /* slate-700 with opacity */
+        }
+        
+        .neon-badge {
+            background-color: rgba(34, 211, 238, 0.1);
+            border: 1px solid rgba(34, 211, 238, 0.4);
+            color: #a5f3fc;
+            box-shadow: 0 0 5px rgba(34, 211, 238, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .neon-badge:hover {
+            color: #e0f2fe;
+            border-color: #67e8f9;
+            box-shadow: 0 0 15px rgba(34, 211, 238, 0.6);
+        }
+
+        /* Typing effect */
+        .typing-container {
+            display: inline-block;
+        }
+
+        .typing-effect {
+            overflow: hidden;
+            border-right: .15em solid #22d3ee; /* The typewriter cursor */
+            white-space: nowrap;
+            margin: 0 auto;
+            letter-spacing: .15em;
+            animation: 
+                typing 2.5s steps(6, end),
+                blink-caret .75s step-end infinite;
+        }
+
+        /* The typing effect animation */
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        /* The typewriter cursor animation */
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #22d3ee; }
+        }
+
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="font-mono bg-slate-950 text-slate-200 pt-16">
+
+    <div id="particles-js"></div>
+
+    <!-- Sticky Navbar -->
+    <nav class="fixed top-0 left-0 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-800 z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#home" class="text-xl font-bold accent-color">FAHRI_DEV</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:accent-color transition-colors">Home</a>
+                <a href="#skills" class="hover:accent-color transition-colors">Stack</a>
+                <a href="#projects" class="hover:accent-color transition-colors">Projects</a>
+                <a href="#contact" class="hover:accent-color transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="home" class="min-h-screen flex flex-col items-center justify-center text-center p-4 relative z-10 -mt-16">
+        <div class="typing-container">
+            <h1 class="typing-effect text-4xl md:text-6xl font-bold accent-color">M Fahri Rivaldi</h1>
+        </div>
+        <p class="mt-4 text-lg md:text-2xl text-slate-300">'Fullstack Developer | Building Digital Portfolio'</p>
+        <div class="mt-8 animate-bounce">
+            <a href="cv-fahri.pdf" download class="glass-card text-cyan-400 border border-cyan-400 font-bold tracking-wider py-4 px-8 rounded-xl hover:bg-cyan-900/30 transition-colors duration-300 inline-block">
+                [ DOWNLOAD_CV.pdf ]
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 md:px-12 relative z-10">
+
+        <!-- Skills Section -->
+        <section id="skills" class="my-24 py-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12"><span class="accent-color">Tech</span> Stack</h2>
+            <div class="glass-card rounded-xl p-8">
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="neon-badge font-semibold py-2 px-4 rounded-lg">Python</span>
+                    <span class="neon-badge font-semibold py-2 px-4 rounded-lg">JavaScript</span>
+                    <span class="neon-badge font-semibold py-2 px-4 rounded-lg">React Native</span>
+                    <span class="neon-badge font-semibold py-2 px-4 rounded-lg">Node.js</span>
+                    <span class="neon-badge font-semibold py-2 px-4 rounded-lg">MySQL</span>
+                    <span class="neon-badge font-semibold py-2 px-4 rounded-lg">Figma</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="my-24 py-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12"><span class="accent-color">Projects</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project 1 -->
+                <div class="glass-card rounded-xl p-6 flex flex-col justify-between transform hover:-translate-y-2 transition-transform duration-300">
+                    <div>
+                        <h3 class="text-2xl font-bold accent-color mb-2">EcoVibe</h3>
+                        <p class="text-slate-400 mb-4">Mobile App Development</p>
+                    </div>
+                    <a href="https://github.com/Fahri0105/PPL-EcoVibe.git" class="btn-accent text-center font-bold py-2 px-4 rounded-lg mt-4">View Project</a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card rounded-xl p-6 flex flex-col justify-between transform hover:-translate-y-2 transition-transform duration-300">
+                    <div>
+                        <h3 class="text-2xl font-bold accent-color mb-2">Online Flower Shop</h3>
+                        <p class="text-slate-400 mb-4">Web E-Commerce</p>
+                    </div>
+                    <a href="https://github.com/Fahri0105/web_E-commerce_flower.git" class="btn-accent text-center font-bold py-2 px-4 rounded-lg mt-4">View Project</a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card rounded-xl p-6 flex flex-col justify-between transform hover:-translate-y-2 transition-transform duration-300">
+                    <div>
+                        <h3 class="text-2xl font-bold accent-color mb-2">Digital Document Validation</h3>
+                        <p class="text-slate-400 mb-4">using cryptography techniques</p>
+                    </div>
+                    <a href="https://github.com/Fahri0105/Tugas_BlockChain.git" class="btn-accent text-center font-bold py-2 px-4 rounded-lg mt-4">View Project</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="my-24 py-12 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4"><span class="accent-color">Initialize</span> Connection</h2>
+            <p class="text-slate-400 mb-8">media profile.</p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                 <a href="mailto:fahrirvaldy69@gmail.com" class="btn-accent font-bold py-2 px-5 rounded-lg">Email</a>
+                 <a href="https://github.com/fahrirvaldy?tab=repositories" target="_blank" class="btn-accent font-bold py-2 px-5 rounded-lg">GitHub</a>
+                 <a href="https://www.linkedin.com/in/m-fahri-rivaldi-36466732b" target="_blank" class="btn-accent font-bold py-2 px-5 rounded-lg">LinkedIn</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-slate-500 relative z-10">
+        <p>System Online © 2026 Fahri</p>
+    </footer>
+
+    <!-- Particles.js Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 80,
+                    "density": {
+                        "enable": true,
+                        "value_area": 800
+                    }
+                },
+                "color": {
+                    "value": "#22d3ee"
+                },
+                "shape": {
+                    "type": "circle"
+                },
+                "opacity": {
+                    "value": 0.5,
+                    "random": true
+                },
+                "size": {
+                    "value": 3,
+                    "random": true
+                },
+                "line_linked": {
+                    "enable": true,
+                    "distance": 150,
+                    "color": "#22d3ee",
+                    "opacity": 0.4,
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 1.5,
+                    "direction": "none",
+                    "random": false,
+                    "straight": false,
+                    "out_mode": "out",
+                    "bounce": false
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": {
+                        "enable": true,
+                        "mode": "grab"
+                    },
+                    "onclick": {
+                        "enable": true,
+                        "mode": "push"
+                    },
+                    "resize": true
+                },
+                "modes": {
+                    "grab": {
+                        "distance": 140,
+                        "line_opacity": 1
+                    },
+                    "push": {
+                        "particles_nb": 4
+                    }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+
+</body>
+</html>
